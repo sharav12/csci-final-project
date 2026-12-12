@@ -1,0 +1,4 @@
+first_name,last_name,dob,phone,email,address,emergency_contact,medical_notes
+Ada,Lovelace,1990-12-10,+34 600 000 001,ada@example.com,"Madrid, Spain",Charles Babbage,Sample patient
+Grace,Hopper,1985-12-09,+34 600 000 002,grace@example.com,"Madrid, Spain",Vincent Hopper,Sample patient
+,MissingFirstName,1990-01-01,,,,,This row is invalid on purpose
